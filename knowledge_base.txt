@@ -1,0 +1,157 @@
+Title: Plastic Materials (PET, HDPE, PVC, LDPE, PP, PS)
+Category: Plastic
+Keywords: plastic, bottle, jug, container, packaging, wrapper, bag, styrofoam, polystyrene, pvc, pet, hdpe, polypropylene, resin code
+Safety_Level: Low to Medium (avoid burning or heating unknown plastics)
+Hazards: Burning plastic releases toxic fumes (dioxins, hydrochloric acid from PVC). Food residue contaminates recycling batches. Thin bags tangle sorting machines.
+Allowed_Actions: Repair, Reuse, Recycle, Upcycle, Disposal, Safety Check
+Prohibited_Actions: Burning plastic, melting unknown plastics indoors without ventilation
+Guidelines:
+- Check the resin identification code (1 to 7) on the bottom of the item.
+- #1 (PET/PETE, e.g., water and soda bottles) and #2 (HDPE, e.g., milk jugs, detergent bottles) are widely accepted in curbside recycling once emptied, rinsed, and dried.
+- #4 (LDPE plastic bags and film) should NOT go in curbside bins; return them to grocery store plastic-film drop-offs or reuse them as bin liners.
+- #5 (PP yogurt tubs, bottle caps) is increasingly recyclable curbside; check local rules.
+- #3 (PVC pipes, vinyl) and #6 (Polystyrene/Styrofoam) are rarely accepted curbside; reuse, donate intact PVC, or dispose of soiled foam in general trash.
+- Reuse rigid food-grade containers for storage or upcycle bottles into planters and organizers. Never heat or cut PVC with power tools without dust protection.
+---
+Title: Wood Materials (Untreated, Painted, and Pressure-Treated Wood)
+Category: Wood
+Keywords: wood, lumber, timber, pallet, furniture, plywood, mdf, particleboard, sawdust, painted wood, treated wood, wooden chair, crate
+Safety_Level: Low to High (High for pressure-treated or lead-painted wood)
+Hazards: Pressure-treated wood contains chemical preservatives (copper, chromated copper arsenate in older wood). Pre-1978 painted wood may contain lead paint. Wood dust irritates lungs.
+Allowed_Actions: Repair, Reuse, Recycle, Upcycle, Disposal, Safety Check
+Prohibited_Actions: Burning pressure-treated or painted wood, composting treated wood, sanding old paint without a respirator and containment
+Guidelines:
+- Untreated solid wood (clean offcuts, wooden furniture, heat-treated pallets stamped "HT") can be repaired with wood glue/screws, reused, upcycled into shelves or garden beds, or chipped into mulch.
+- Pressure-treated wood (often greenish tint, used for decks/fences) and pallets stamped "MB" (methyl bromide) must NEVER be burned, composted, or used for food-contact items or raised vegetable beds.
+- Painted or varnished wood and engineered wood (plywood, MDF, particleboard) contain glues and coatings; do not burn or compost. Donate intact furniture or take scraps to a construction and demolition (C&D) recycling facility or landfill.
+- Wear a dust mask/respirator and safety glasses when cutting or sanding any wood.
+---
+Title: Paper and Cardboard Materials
+Category: Paper
+Keywords: paper, cardboard, box, corrugated, newspaper, magazine, office paper, receipt, pizza box, carton, envelope, book, shredded paper
+Safety_Level: Low
+Hazards: Paper is highly flammable; store away from heat sources. Shredded paper jams sorting rollers unless bagged or composted. Thermal receipts may contain BPA/BPS.
+Allowed_Actions: Repair, Reuse, Recycle, Upcycle, Disposal, Safety Check
+Prohibited_Actions: Recycling heavily greased, food-soaked, or wet paper/cardboard
+Guidelines:
+- Clean corrugated cardboard boxes, newspapers, magazines, and office paper are widely recyclable. Flatten boxes and remove large plastic tape or foam inserts.
+- Reuse sturdy shipping boxes for moving/storage, or upcycle scrap paper into notepads, papier-mache, or drawer dividers.
+- Greasy or cheese-soaked pizza boxes, used paper towels, tissues, and waxed paper CANNOT be recycled as clean paper. Compost clean food-soiled paper if local organics collection allows, or place greasy sections in general trash (tear off clean lid halves for recycling).
+- Thermal paper receipts and plastic-coated/foil wrapping paper belong in general trash rather than paper recycling.
+---
+Title: Glass Materials (Bottles, Jars, Mirrors, and Broken Glass)
+Category: Glass
+Keywords: glass, bottle, jar, broken glass, window pane, mirror, drinking glass, pyrex, ceramic, shard, windshield
+Safety_Level: Medium to High (Severe cut/puncture hazard when broken)
+Hazards: Sharp shards cause severe lacerations. Heat-resistant glass (Pyrex), mirrors, ceramics, and window glass have different melting points and contaminate bottle recycling.
+Allowed_Actions: Repair, Reuse, Recycle, Upcycle, Disposal, Safety Check
+Prohibited_Actions: Putting broken glass loose in trash or recycling bags, mixing mirrors/Pyrex/ceramics into container glass recycling
+Guidelines:
+- Intact glass bottles and jars are endlessly recyclable. Empty, rinse lightly, remove metal lids (recycle lids separately if required), and place in glass recycling.
+- Intact jars and bottles are ideal for reuse (dry food storage, spice jars) or upcycling (vases, candle holders).
+- Mirrors, window panes, drinking glasses, ceramics, and borosilicate cookware (Pyrex) must NOT be placed in curbside glass recycling. Donate intact items or dispose of them safely.
+- For broken glass: wear thick cut-resistant gloves and closed-toe shoes, sweep carefully (use damp paper towel for tiny slivers), wrap shards securely in thick newspaper or a rigid puncture-proof cardboard box, tape closed, label "BROKEN GLASS", and place in regular trash (do not put loose broken glass in recycling).
+---
+Title: Metal Materials (Aluminum, Steel, Copper, and Scrap Metal)
+Category: Metal
+Keywords: metal, aluminum, can, tin, steel, iron, copper, wire, pot, pan, foil, brass, scrap metal, rusty tool
+Safety_Level: Low to Medium (Sharp edges, rust, heat conductivity)
+Hazards: Cut metal edges and torn cans can cause deep cuts. Rusty tools pose tetanus risk if skin is punctured. Coated or oily metal fumes are toxic if heated.
+Allowed_Actions: Repair, Reuse, Recycle, Upcycle, Disposal, Safety Check
+Prohibited_Actions: Burning coated metals, placing pressurized metal canisters in regular scrap without depressurizing
+Guidelines:
+- Aluminum beverage cans, clean aluminum foil (balled up to fist size), and steel/tin food cans are highly valuable and infinitely recyclable. Rinse food residue and keep sharp lids tucked inside cans.
+- Metal tools, cookware, and hardware with minor rust or loose handles can often be repaired (wire-brush rust, oil hinges, tighten fasteners) and reused.
+- Scrap metals like copper wire, brass fittings, iron pipes, and aluminum siding should be taken to a local scrap metal recycler rather than household trash.
+- Never place metal objects inside a microwave. Wear gloves when handling jagged scrap metal.
+---
+Title: Rubber Materials (Tires, Inner Tubes, Mats, and Synthetic Rubber)
+Category: Rubber
+Keywords: rubber, tire, tyre, inner tube, bicycle tube, shoe sole, rubber band, mat, yoga mat, hose, gasket, silicone
+Safety_Level: Low to Medium (High environmental hazard if burned)
+Hazards: Burning rubber releases thick toxic black smoke, heavy metals, and carcinogenic compounds. Old tires collect rainwater and breed mosquitoes if stored outdoors.
+Allowed_Actions: Repair, Reuse, Recycle, Upcycle, Disposal, Safety Check
+Prohibited_Actions: Burning tires or rubber waste, dumping tires outdoors, placing tires in curbside recycling bins
+Guidelines:
+- Bicycle inner tubes, garden hoses, and rubber footwear soles can often be repaired with rubber patch kits or flexible adhesive.
+- Do NOT put tires or rubber items in curbside recycling bins. Return old car/bike tires to tire retailers, auto shops, or municipal tire drop-off centers where they are shredded into crumb rubber for playgrounds or asphalt.
+- Upcycle clean inner tubes into durable straps, bungee ties, tool handle grips, or waterproof pouches; upcycle old rubber mats into garage floor protectors or knee pads.
+- Small broken rubber bands, worn gaskets, or deteriorated hoses that cannot be repaired or recycled locally go into general trash.
+---
+Title: Clothes and Textiles (Cotton, Wool, Synthetics, and Footwear)
+Category: Clothes and Textiles
+Keywords: clothes, clothing, textile, fabric, shirt, jeans, cotton, polyester, wool, jacket, towel, bedding, shoes, torn clothes
+Safety_Level: Low (Unless contaminated with mold, chemicals, or biohazards)
+Hazards: Fast-fashion synthetic textiles shed microplastics when washed. Textile items soaked in oil, paint, or solvents can pose a spontaneous combustion or toxic risk.
+Allowed_Actions: Repair, Reuse, Recycle, Upcycle, Disposal, Safety Check
+Prohibited_Actions: Putting loose clothing in curbside recycling bins (tangles sorting machinery), donating moldy or chemical-soaked textiles
+Guidelines:
+- Wearable, clean clothing and shoes should be reused, swapped, or donated to local thrift stores or shelters.
+- Minor damage (missing buttons, small rips, broken zippers, loose hems) can easily be repaired with basic sewing or fabric patches.
+- Clean but unwearable/torn cotton or linen textiles can be upcycled into cleaning rags, reusable tote bags, pet bedding, or quilting scraps, or dropped at textile recycling bins (often labeled for fiber recycling/insulation).
+- Never put textiles in standard curbside recycling bins. Textiles contaminated with automotive oil, solvents, or mold must be safely disposed of in trash (or hazardous waste if solvent-soaked) rather than donated.
+---
+Title: Electronic Waste (Phones, Laptops, Cables, and Appliances)
+Category: Electronic Waste
+Keywords: electronics, e-waste, phone, smartphone, laptop, computer, tablet, charger, cable, wire, tv, monitor, printer, appliance, circuit board
+Safety_Level: Medium to High (Toxic heavy metals and internal capacitors/batteries)
+Hazards: Electronics contain lead, mercury, cadmium, brominated flame retardants, and internal lithium batteries or high-voltage capacitors (especially in CRTs, microwaves, and power supplies).
+Allowed_Actions: Repair, Reuse, Recycle, Upcycle, Disposal, Safety Check
+Prohibited_Actions: Throwing electronics in regular household trash, crushing or burning circuit boards, opening CRT monitors or microwave capacitors without training
+Guidelines:
+- Working electronics should be reused, sold, or donated after performing a full factory reset and wiping personal data.
+- Common issues (cracked screen, failing battery, worn charging port, slow storage) can often be repaired by certified repair shops or guided repair programs.
+- Broken electronics and tangled cables belong at certified e-waste drop-off centers, electronics retailers (many accept old cables, laptops, and phones for free), or municipal hazardous/e-waste events—NEVER in regular trash or curbside recycling.
+- Remove loose batteries if safely accessible before e-waste recycling, and never puncture internal battery packs.
+---
+Title: Batteries (Alkaline, Lithium-Ion, Button Cells, and Lead-Acid)
+Category: Batteries
+Keywords: battery, batteries, alkaline, aa, aaa, lithium, lithium-ion, li-ion, rechargeable, button cell, coin battery, car battery, lead-acid, power bank
+Safety_Level: High (Fire, explosion, acid burn, and ingestion hazards)
+Hazards: Lithium-ion and button batteries can short-circuit and ignite if terminals touch metal. Lead-acid batteries contain corrosive sulfuric acid and toxic lead. Button cells are fatal if swallowed by children or pets.
+Allowed_Actions: Recycle, Disposal, Safety Check
+Prohibited_Actions: Throwing rechargeable/lithium/lead-acid batteries in household trash or curbside recycling, puncturing, crushing, or incinerating batteries, DIY repairing sealed battery cells
+Guidelines:
+- Tape the terminals of lithium-ion, 9V, and button-cell batteries with non-conductive electrical or clear tape before storage or drop-off to prevent short-circuit fires.
+- NEVER place lithium-ion, NiMH, button-cell, or car batteries in regular household trash or curbside recycling bins (they cause garbage truck and facility fires).
+- Take all rechargeable, lithium, and button batteries to dedicated battery recycling drop-offs (hardware stores, electronics stores, or municipal household hazardous waste sites).
+- Take lead-acid car/UPS batteries to auto parts stores or hazardous waste facilities. Standard single-use alkaline batteries (AA/AAA) should also be recycled where available or checked against local disposal rules.
+---
+Title: Damaged, Swollen, or Leaking Lithium-Ion Batteries
+Category: Batteries (Critical Hazard)
+Keywords: swollen battery, puffed battery, bulging phone, leaking battery, smoking battery, punctured battery, damaged lithium, hot battery, thermal runaway
+Safety_Level: Critical / High Hazard
+Hazards: Swollen, punctured, or overheating lithium-ion batteries can enter thermal runaway, causing sudden intense fire, toxic hydrogen fluoride gas, and explosion.
+Allowed_Actions: Safety Check, Disposal
+Prohibited_Actions: Repair, Reuse, Upcycle, charging a swollen battery, puncturing or squeezing the battery, placing in regular trash or standard indoor bins
+Guidelines:
+- STOP immediately: do NOT charge, use, press, puncture, or attempt to repair or reuse a swollen or damaged lithium-ion battery.
+- Move the device or battery carefully (using non-conductive gloves or tongs if warm) outdoors or onto a non-flammable surface (concrete, ceramic, or a bucket of dry sand/vermiculite) away from flammable items, children, and pets.
+- Do NOT put water on a lithium-metal fire or store swollen batteries in sealed airtight containers that could build pressure.
+- Contact your local Household Hazardous Waste (HHW) facility, fire department non-emergency line, or specialized e-waste handler for instructions on safe emergency drop-off of damaged batteries.
+---
+Title: Chemicals and Hazardous Household Substances
+Category: Chemicals and Hazardous Substances
+Keywords: chemical, bleach, paint, solvent, acetone, thinner, pesticide, herbicide, motor oil, antifreeze, drain cleaner, ammonia, mercury, thermometer, fluorescent bulb, cfl
+Safety_Level: Critical / High Hazard
+Hazards: Mixing chemicals (such as bleach and ammonia) produces lethal toxic gas. Paints, solvents, pesticides, and motor oil contaminate groundwater and poison wildlife. CFL bulbs and old thermometers contain toxic mercury.
+Allowed_Actions: Safety Check, Disposal (Household Hazardous Waste)
+Prohibited_Actions: Repair, Upcycle, pouring chemicals down drains or storm sewers, mixing unknown chemicals, burning chemical containers, placing hazardous liquids in regular trash
+Guidelines:
+- Keep hazardous chemicals in their original labeled containers with lids tightly sealed. NEVER mix different cleaning agents or unknown liquids.
+- Do NOT pour paint, oil, solvents, pesticides, or pool chemicals down sinks, toilets, storm drains, or onto soil.
+- Take leftover oil-based paints, solvents, pesticides, used motor oil, fluorescent/CFL bulbs, and mercury thermometers to a certified Household Hazardous Waste (HHW) collection site or auto/hardware store take-back program.
+- For empty or completely dried-out latex (water-based) paint cans, check local rules—dried latex paint is often accepted in regular trash with the lid off, whereas liquid paint requires drying with cat litter/paint hardener or HHW drop-off.
+- If a spill or fume exposure occurs, ventilate the area immediately, wear protective gloves/eyewear, and follow Safety Data Sheet (SDS) or poison control guidance.
+---
+Title: Pressurized Containers and Aerosol Cans
+Category: Chemicals and Hazardous Substances
+Keywords: aerosol, spray can, spray paint, propane tank, butane canister, compressed gas, deodorant spray, whipped cream charger
+Safety_Level: High (Explosion and flammability hazard)
+Hazards: Pressurized cans can explode violently if punctured, crushed in garbage compactors, or exposed to heat/fire. Propellants are often highly flammable.
+Allowed_Actions: Reuse (only if intact and as originally intended), Recycle (only when completely empty if local rules allow), Disposal, Safety Check
+Prohibited_Actions: Puncturing pressurized cans, heating or burning cans, upcycling/cutting aerosol cans, tossing partially full cans into recycling
+Guidelines:
+- NEVER puncture, crush, cut, or incinerate any aerosol can or propane/butane cylinder—even if it feels empty, residual pressurized gas can ignite or explode.
+- Partially full spray paint cans, pesticide sprays, or camping fuel cylinders must go to a Household Hazardous Waste (HHW) facility.
+- Only completely empty household aerosol cans (no hiss when pressed) may be accepted by some curbside metal recycling programs—check local guidelines and leave the nozzle intact unless instructed otherwise.
